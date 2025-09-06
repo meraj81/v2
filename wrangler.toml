@@ -1,0 +1,8 @@
+name = "v2"
+main = "src/worker.ts"
+compatibility_date = "2024-05-29"
+compatibility_flags = ["nodejs_compat"]
+
+kv_namespaces = [
+  { binding = "settings", id = "ab2d195cda504913b6ec690c2cc101bb" }
+]
